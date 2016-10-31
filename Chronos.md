@@ -1,4 +1,4 @@
-###Chronos 정리
+# Chronos 정리
 ## 1.Chronos란
 
 Chronos는 Unix기반 운영체제에서 실시간 기반의 ***스케쥴러인 역활을하는 Mesos 프레임워크이다.*** 주기적으로 실행하는 작업이라면 Chronos를 이용한다.
