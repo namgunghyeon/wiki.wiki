@@ -1,11 +1,11 @@
-## Fluentd정리
-### 1.Fluentd란
+# Fluentd정리
+## 1.Fluentd란
 C와 Ruby로 만들어진 Log Aggregator 시스템으로 단순함과 안전성을 초점으로 두며 대용량 처리에 기반을 두고 만들어졌다. Fluentd의 가장 큰특징이자 장점은 쉽게 Plugin을 만들 수 있고, 많은 Plugin들이 있다. Ruby로 만들어져 Plugin을 gem으로 배포하기 때문에 쉽게 붙일 수 있으며 성능이 필요한 부분은 C언어로 만들어져 있다. 기본 포멧으로 JSON을 이용해 개발 접근성이 쉽다.
 
 ![flunentd](https://github.com/namgunghyeon/wiki/blob/master/images/fluentd/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202016-10-30%20%EC%98%A4%ED%9B%84%2010.00.38.png?raw=true)
 
 
-### 2.구조
+## 2.구조
 Fluentd를 설치하면, 서버에서 기동되고 있는 서버(또는 애플리케이션)에서 로그를 수집해 중앙 로그 저장소로 전송하는 방식을 가장 기본적인 구조로 Fluentd가 로그 수집 에이전트 역할만하는 구조이다.
 
 ![flunentd](https://github.com/namgunghyeon/wiki/blob/master/images/fluentd/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202016-10-30%20%EC%98%A4%ED%9B%84%2010.00.44.png?raw=true)
@@ -73,7 +73,7 @@ Buffer(option)
 
 ***Tag***: 각 로그 레코드는 Tag를 통해서 로그의 종류가 정해지는데, 이 Tag에 따라서 로그에 대한 필터링, 라우팅과 같은 플러그인에 적용된다.
 
- ### 3.설치 및 테스트
+## 3.설치 및 테스트
 
 
 
