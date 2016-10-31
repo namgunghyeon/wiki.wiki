@@ -38,25 +38,25 @@ Input -> Engine -> Output의 흐름으로 이루어지고, Parser, Buffer, Filte
 
 ![fluentd](https://github.com/namgunghyeon/wiki/blob/master/images/fluentd/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202016-10-30%20%EC%98%A4%ED%9B%84%2010.01.14.png?raw=true)
 
-Input
+***Input***
 :   로그를 수집하는 플러그인으로, 다양한 로그 소스를 지원하고있다. Http, Tail, TCP등 기본적인 플러그인 외에도, 확장 플러그인을 통해서 다양한 포멧을 읽을 수 있다.
 
-Parser(Option)
+***Parser(Option)***
 :   Fluentd에서 지원하지 않는 데이터의 포멧의 경우 Parse플러인을 선택적으로 사용할 수 있다.
 
-Filter(Option)
+***Filter(Option)***
 :   읽어드린 데이터를 Out으로 보내기전에 처리할 수 있는 기능
   - 필터링
   - 데이터 필드 추가
   - 데이터 필드 삭제 또는 특정필드 마킹
 
-Output
+***Output***
 :   필터링된 데이터를 로그 저장소에 데이터를 저장한다.(DB, AWS S3, Hadoop...)
 
-Formatter(option)
+***Formatter(option)***
 :   Formatter를 이용하면 쓰는 데이터의 포멧을 정의할 수 있다.
 
-Buffer(option)
+***Buffer(option)***
 :   Input에서 들어온 데이터를 바로 Output으로 보내서 쓰는것이 아니라 중간에 선택적으로 Buffer에 저장하고 Throtting을 할 수 있다. 버퍼는 File, Memory를 사용할 수 있다.
 
 ![fluentd](https://github.com/namgunghyeon/wiki/blob/master/images/fluentd/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202016-10-30%20%EC%98%A4%ED%9B%84%2010.01.25.png?raw=true)
