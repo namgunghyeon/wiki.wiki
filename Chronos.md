@@ -19,7 +19,7 @@ echo "deb http://repos.mesosphere.io/${DISTRO} ${CODENAME} main" | \ sudo tee/et
 sudo apt-get -y update
 
 
-	위 과정은 메소스를 설치해서 진행하지 않아도 OK
+위 과정은 메소스를 설치해서 진행하지 않아도 OK
 sudo apt-get -y install chronos
 sudo service chronos start
 tail -f /var/log/syslog
@@ -37,6 +37,12 @@ tail -f /var/log/syslog
 4. 생성된 스케쥴 파일을 Chronos API로 전달한다.
     curl -L -H "Content-Type: application/json" -X POST -d@schedule.json http://130.211.188.2:4400/scheduler/iso8601
 5.Chronos UI화면에 추가되었는지 확인한다.
+```
+
+Mesos가 알아서 Slave에게 Batch잡을 할당해서 실행된다.
+```
+https://github.com/namgunghyeon/python_process_read_job
+https://hub.docker.com/r/namkunghyeon/python_process_read/
 ```
 
 ![chrono 실행 이미지](https://github.com/namgunghyeon/wiki/blob/master/images/chronos/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202016-10-30%20%EC%98%A4%ED%9B%84%2010.07.04.png?raw=true)
