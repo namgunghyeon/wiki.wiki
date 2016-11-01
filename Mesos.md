@@ -186,7 +186,7 @@ CPU, Mem을 할당 가능할 때 까지 할당하면서 여러개의 프로세�
 ![mesos](https://github.com/namgunghyeon/wiki/blob/master/images/mesos/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202016-10-30%20%EC%98%A4%ED%9B%84%209.56.48.png?raw=true)
 ![mesos](https://github.com/namgunghyeon/wiki/blob/master/images/mesos/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202016-10-30%20%EC%98%A4%ED%9B%84%209.56.53.png?raw=true)
 
-적절하게 value 값을 변경해 Multi Cluster로 처리가 가능하다.
+적절하게 value 값을 변경해 Cluster로 처리가 가능하다.
 
 **출처:
 http://mesos.apache.org/
