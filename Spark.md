@@ -125,6 +125,9 @@ http://130.211.188.2:9914/cluster-test.py    <- 실행해야할 파일 python -m
 
 https://github.com/namkunghyeon/python_spark
 
+## TODO
+GCE에서 했던 사용했던 부분을 VirtualBox로 다시해보기
+
 **출처 :
 http://ourcstory.tistory.com/124
 https://jaceklaskowski.gitbooks.io/mastering-apache-spark/content/spark-mesos.html
