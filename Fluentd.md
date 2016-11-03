@@ -1,11 +1,11 @@
-# Fluentd정리
-## 1.Fluentd란
+## Fluentd정리
+### 1.Fluentd란
 C와 Ruby로 만들어진 Log Aggregator 시스템으로 단순함과 안전성을 초점으로 두며 대용량 처리에 기반을 두고 만들어졌다. Fluentd의 가장 큰특징이자 장점은 쉽게 Plugin을 만들 수 있고, 많은 Plugin들이 있다. Ruby로 만들어져 Plugin을 gem으로 배포하기 때문에 쉽게 붙일 수 있으며 성능이 필요한 부분은 C언어로 만들어져 있다. 기본 포멧으로 JSON을 이용해 개발 접근성이 쉽다.
 
 ![flunentd](https://github.com/namgunghyeon/wiki/blob/master/images/fluentd/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202016-10-30%20%EC%98%A4%ED%9B%84%2010.00.38.png?raw=true)
 
 
-## 2.구조
+### 2.구조
 Fluentd를 설치하면, 서버에서 기동되고 있는 서버(또는 애플리케이션)에서 로그를 수집해 중앙 로그 저장소로 전송하는 방식을 가장 기본적인 구조로 Fluentd가 로그 수집 에이전트 역할만하는 구조이다.
 
 ![flunentd](https://github.com/namgunghyeon/wiki/blob/master/images/fluentd/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202016-10-30%20%EC%98%A4%ED%9B%84%2010.00.44.png?raw=true)
@@ -38,25 +38,25 @@ Input -> Engine -> Output의 흐름으로 이루어지고, Parser, Buffer, Filte
 
 ![fluentd](https://github.com/namgunghyeon/wiki/blob/master/images/fluentd/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202016-10-30%20%EC%98%A4%ED%9B%84%2010.01.14.png?raw=true)
 
-***Input***
+Input
 :   로그를 수집하는 플러그인으로, 다양한 로그 소스를 지원하고있다. Http, Tail, TCP등 기본적인 플러그인 외에도, 확장 플러그인을 통해서 다양한 포멧을 읽을 수 있다.
 
-***Parser(Option)***
+Parser(Option)
 :   Fluentd에서 지원하지 않는 데이터의 포멧의 경우 Parse플러인을 선택적으로 사용할 수 있다.
 
-***Filter(Option)***
+Filter(Option)
 :   읽어드린 데이터를 Out으로 보내기전에 처리할 수 있는 기능
   - 필터링
   - 데이터 필드 추가
   - 데이터 필드 삭제 또는 특정필드 마킹
 
-***Output***
+Output
 :   필터링된 데이터를 로그 저장소에 데이터를 저장한다.(DB, AWS S3, Hadoop...)
 
-***Formatter(option)***
+Formatter(option)
 :   Formatter를 이용하면 쓰는 데이터의 포멧을 정의할 수 있다.
 
-***Buffer(option)***
+Buffer(option)
 :   Input에서 들어온 데이터를 바로 Output으로 보내서 쓰는것이 아니라 중간에 선택적으로 Buffer에 저장하고 Throtting을 할 수 있다. 버퍼는 File, Memory를 사용할 수 있다.
 
 ![fluentd](https://github.com/namgunghyeon/wiki/blob/master/images/fluentd/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202016-10-30%20%EC%98%A4%ED%9B%84%2010.01.25.png?raw=true)
@@ -67,14 +67,81 @@ Input -> Engine -> Output의 흐름으로 이루어지고, Parser, Buffer, Filte
 
 ![fluentd](https://github.com/namgunghyeon/wiki/blob/master/images/fluentd/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202016-10-30%20%EC%98%A4%ED%9B%84%2010.01.32.png?raw=true)
 
-***Time***: 로그 데이터 생성 시간
+***Time***:로그 데이터 생성 시간
 
 ***Record***:로그 데이터를 내용으로 JSON 형태로 정의한다.
 
-***Tag***: 각 로그 레코드는 Tag를 통해서 로그의 종류가 정해지는데, 이 Tag에 따라서 로그에 대한 필터링, 라우팅과 같은 플러그인에 적용된다.
+***Tag***:각 로그 레코드는 Tag를 통해서 로그의 종류가 정해지는데, 이 Tag에 따라서 로그에 대한 필터링, 라우팅과 같은 플러그인에 적용된다.
 
-## 3.설치 및 테스트
+### 3.설치 및 테스트
+![flunentd](https://github.com/namgunghyeon/wiki/blob/master/images/fluentd/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202016-11-04%20%EC%98%A4%EC%A0%84%2012.09.17.png?raw=true)
 
+**설치**
+Ubuntu 14.04
+```
+http://docs.fluentd.org/articles/install-by-deb
+
+For Trusty,
+curl -L https://toolbelt.treasuredata.com/sh/install-ubuntu-trusty-td-agent2.sh | sh
+
+실행
+sudo /etc/init.d/td-agent restart
+
+sudo /etc/init.d/td-agent start
+sudo /etc/init.d/td-agent stop
+sudo /etc/init.d/td-agent restart
+sudo /etc/init.d/td-agent status
+
+```
+
+```
+fluentd-01@ubuntu:/var/log/td-agent$ td-agent -h
+Usage: td-agent [options]
+    -s, --setup [DIR=/etc/td-agent]  install sample configuration file to the directory
+    -c, --config PATH                config file path (default: /etc/td-agent/td-agent.conf)
+        --dry-run                    Check fluentd setup is correct or not
+        --show-plugin-config=PLUGIN  Show PLUGIN configuration and exit(ex: input:dummy)
+    -p, --plugin DIR                 add plugin directory
+    -I PATH                          add library path
+    -r NAME                          load library
+    -d, --daemon PIDFILE             daemonize fluent process
+        --no-supervisor              run without fluent supervisor
+        --user USER                  change user
+        --group GROUP                change group
+    -o, --log PATH                   log file path
+    -i CONFIG_STRING,                inline config which is appended to the config file on-fly
+        --inline-config
+        --emit-error-log-interval SECONDS
+                                     suppress interval seconds of emit error logs
+        --suppress-repeated-stacktrace [VALUE]
+                                     suppress repeated stacktrace
+        --without-source             invoke a fluentd without input plugins
+        --use-v1-config              Use v1 configuration format (default)
+        --use-v0-config              Use v0 configuration format
+    -v, --verbose                    increase verbose level (-v: debug, -vv: trace)
+    -q, --quiet                      decrease verbose level (-q: warn, -qq: error)
+        --suppress-config-dump       suppress config dumping when fluentd starts
+    -g, --gemfile GEMFILE            Gemfile path
+    -G, --gem-path GEM_INSTALL_PATH  Gemfile install path (default: $(dirname $gemfile)/vendor/bundle)
+fluentd-01@ubuntu:/var/log/td-agent$
+```
+
+**Input Plugins**
+- in_tail
+- in_http
+- in_exec
+- in_syslog
+- in_forward
+
+
+**Output Plogins**
+- out_stdout(Non-Buffered)
+- out_file
+- **out_forward**
+
+
+**Formatter**
+- csv, tsv, ltsv
 
 
 ***출처:
