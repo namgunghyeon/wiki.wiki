@@ -10,17 +10,21 @@ Cassandra는 Scalability와 High Avaliablility에 최적화된 대표적인 분�
 
 Partition Key데이터의 hash값을 기준으로 Data를 분산한다. 처음 각 노드가 Ring에 참여하면 Cassandra의 conf/cassandra.yaml에 정의된 각 설정을 통해 각 노드마다 고유의 Hash 범위를 부여 받는다. Read/Write요청이 오면 Partition Key를 통해서 Hash값을 계산해 데이터가 어느 노드에 있는지 알고 접근할 수 있다. 계산된 Hash값을 Token이라고 부른다.
 
+
+
+![cassandra](https://github.com/namgunghyeon/wiki/blob/master/images/cassandra/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202016-11-06%20%EC%98%A4%ED%9B%84%2011.39.58.png?raw=true)
 초창기의 Cassandra Data Structure는 **Keyspace > Column Family > Row > Column(Column Name + Column Value)** 형태로 구성되어 있었다.
 Keyspace와 Column Family에 대한 정보는 모든 Cassandra Node의 메모리에 저장된다
 
-![cassandra](https://github.com/namgunghyeon/wiki/blob/master/images/cassandra/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202016-11-06%20%EC%98%A4%ED%9B%84%2011.39.58.png?raw=true)
 
-Cassandra 1.2에서는  **Keyspace > Table > Row > Column(Column Name + Column Value)** 로 변경이 되었다.
 
 ![cassandra](https://github.com/namgunghyeon/wiki/blob/master/images/cassandra/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202016-11-06%20%EC%98%A4%ED%9B%84%2011.40.02.png?raw=true)
+Cassandra 1.2에서는  **Keyspace > Table > Row > Column(Column Name + Column Value)** 로 변경이 되었다.
 
-
+![cassandra](https://github.com/namgunghyeon/wiki/blob/master/images/cassandra/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202016-11-06%20%EC%98%A4%ED%9B%84%2011.32.18.png?raw=true)
+**CQL은 이를 있는 그대로 표현하지 않고 한 단계 추상화해 표현한다.**
 여기에서의 Row와 Column은 Cassandra Data Layer의 Row와 Column을 의미하지 않는다.
+위의 CQL Table에서 Row와 Column은 실제 데이터가 저장되는 Cassandra Data Layer의 Row, Column과는 의미가 다르다. CQL에서는 RDBMS의 Tuple, Attribute와 유사한 테이블의 행과 열의 의미와 가깝다.
 
 **Keyspace**
 
