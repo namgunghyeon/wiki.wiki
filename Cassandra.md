@@ -22,8 +22,8 @@ Keyspace와 Column Family에 대한 정보는 모든 Cassandra Node의 메모리
 Cassandra 1.2에서는  **Keyspace > Table > Row > Column(Column Name + Column Value)** 로 변경이 되었다.
 
 ![cassandra](https://github.com/namgunghyeon/wiki/blob/master/images/cassandra/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202016-11-06%20%EC%98%A4%ED%9B%84%2011.32.18.png?raw=true)
+
 **CQL은 이를 있는 그대로 표현하지 않고 한 단계 추상화해 표현한다.**
-여기에서의 Row와 Column은 Cassandra Data Layer의 Row와 Column을 의미하지 않는다.
 위의 CQL Table에서 Row와 Column은 실제 데이터가 저장되는 Cassandra Data Layer의 Row, Column과는 의미가 다르다. CQL에서는 RDBMS의 Tuple, Attribute와 유사한 테이블의 행과 열의 의미와 가깝다.
 
 **Keyspace**
