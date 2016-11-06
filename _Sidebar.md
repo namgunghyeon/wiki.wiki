@@ -11,6 +11,7 @@
 * DB
     * [[InfluxDB | https://github.com/namgunghyeon/wiki/wiki/InfluxDB]]
     * [[Mysql| https://github.com/namgunghyeon/wiki/wiki/Mysql]]
+    * [[Redis | https://github.com/namgunghyeon/wiki/wiki/Redis]]
 * Log
     * [[Fluentd | https://github.com/namgunghyeon/wiki/wiki/Fluentd]]
     * [[Flume | https://github.com/namgunghyeon/wiki/wiki/Flume]]
@@ -19,7 +20,6 @@
     * [[Go| https://github.com/namgunghyeon/wiki/wiki/Go]]
     * [[Scala| https://github.com/namgunghyeon/wiki/wiki/Scala]]
 * ETC
-    * [[Redis | https://github.com/namgunghyeon/wiki/wiki/Redis]]
     * [[Docker | https://github.com/namgunghyeon/wiki/wiki/Docker]]
     * [[VirtualBox | https://github.com/namgunghyeon/wiki/wiki/Virtualbox]]
 
