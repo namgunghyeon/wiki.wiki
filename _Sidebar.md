@@ -11,7 +11,6 @@
 * DB
     * [[InfluxDB | https://github.com/namgunghyeon/wiki/wiki/InfluxDB]]
     * [[Mysql| https://github.com/namgunghyeon/wiki/wiki/Mysql]]
-    
 * Log
     * [[Fluentd | https://github.com/namgunghyeon/wiki/wiki/Fluentd]]
     * [[Flume | https://github.com/namgunghyeon/wiki/wiki/Flume]]
