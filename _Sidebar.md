@@ -9,12 +9,12 @@
     * [[Cassandra | https://github.com/namgunghyeon/wiki/wiki/Cassandra]]
     * [[HBase | https://github.com/namgunghyeon/wiki/wiki/Hbase]]
 * DB
-    * [[www.naver.com | https://github.com/namgunghyeon/wiki/wiki/Chronos]]
+    
 * Log
     * [[Fluentd | https://github.com/namgunghyeon/wiki/wiki/Fluentd]]
     * [[Flume | https://github.com/namgunghyeon/wiki/wiki/Flume]]
 * Language
-    * [[www.naver.com | https://github.com/namgunghyeon/wiki/wiki/Chronos]]
+
 * ETC
     * [[Redis | https://github.com/namgunghyeon/wiki/wiki/Redis]]
     * [[Docker | https://github.com/namgunghyeon/wiki/wiki/Docker]]
