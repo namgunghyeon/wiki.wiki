@@ -13,6 +13,7 @@
 * Log
     * [[Fluentd | https://github.com/namgunghyeon/wiki/wiki/Fluentd]]
     * [[Flume | https://github.com/namgunghyeon/wiki/wiki/Flume]]
+    * [[Kafka | https://github.com/namgunghyeon/wiki/wiki/Kafka]]
 * Language
 
 * ETC
