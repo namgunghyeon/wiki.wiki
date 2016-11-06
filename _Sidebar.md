@@ -7,15 +7,18 @@
     * [[Tajo | https://github.com/namgunghyeon/wiki/wiki/Tajo]]
     * [[Presto | https://github.com/namgunghyeon/wiki/wiki/Presto]]
     * [[Cassandra | https://github.com/namgunghyeon/wiki/wiki/Cassandra]]
-    * [[HBase | https://github.com/namgunghyeon/wiki/wiki/Hbase]]
+    * [[HBase | https://github.com/namgunghyeon/wiki/wiki/HBase]]
 * DB
+    * [[InfluxDB | https://github.com/namgunghyeon/wiki/wiki/InfluxDB]]
+    * [[Mysql| https://github.com/namgunghyeon/wiki/wiki/Mysql]]
     
 * Log
     * [[Fluentd | https://github.com/namgunghyeon/wiki/wiki/Fluentd]]
     * [[Flume | https://github.com/namgunghyeon/wiki/wiki/Flume]]
     * [[Kafka | https://github.com/namgunghyeon/wiki/wiki/Kafka]]
 * Language
-
+    * [[Go| https://github.com/namgunghyeon/wiki/wiki/Go]]
+    * [[Scala| https://github.com/namgunghyeon/wiki/wiki/Scala]]
 * ETC
     * [[Redis | https://github.com/namgunghyeon/wiki/wiki/Redis]]
     * [[Docker | https://github.com/namgunghyeon/wiki/wiki/Docker]]
