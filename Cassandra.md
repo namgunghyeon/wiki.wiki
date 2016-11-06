@@ -70,5 +70,7 @@ Primary Key는 최소 1개 이상이 Partition Key와 0개 이상의 Cluster Key
 Composite partition Key는 2개 이상의 다수의 CQL Column으로 이루어진 Partition Key를 의미한다.
 
 
+작업중
+
 **출처:
 http://meetup.toast.com/posts/58**
