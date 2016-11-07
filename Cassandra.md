@@ -86,6 +86,7 @@ Read요청이 오면 Coordinator 노드는 해당 요청의  Row Key를 Hashing�
 ![cassandra](https://github.com/namgunghyeon/wiki/blob/master/images/cassandra/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202016-11-08%20%EC%98%A4%EC%A0%84%201.27.03.png?raw=true)
 
 1.Mem Table를 확인한다.
+
 2.Bloom Filter를 확인한다.
  - Bloom Filter란 긍정 오류는 발생할 수 있지만, 부정 오류는 발생하지 않는 확률적인 자료구조, 없는걸 있다고 거짓말 할 수는 있지만 있는걸 없다고 하지 않는다.
 
