@@ -104,12 +104,22 @@ Cassandras는 SSTable이 Immutable하기 때문에 Update는 Delete -> Insert �
 **Delete**
 ![cassandra](https://github.com/namgunghyeon/wiki/blob/master/images/cassandra/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202016-11-08%20%EC%98%A4%EC%A0%84%201.52.02.png?raw=true)
 
+Read성능
+MemTable이나 SSTable의 데이터를 삭제 했더라도 Tombstone이 Marking되어있을 뿐 실제로는 Compaction이 발생전 까지 디스크에 존재 데이터를 Read할 때 순서대로 읽기 때문에 삭제 마킹이 되어도 읽고 지나간다.
+
 **Secondary Index**
+Range쿼리을 사용할 수 없음.
 
 **Memory Orverflow**
 Cassandra는 모든 Keyspace와 Table에 대한 Metadata를 JVM 메모리에 올려 놓고 사용하고 있고 이것은 분산 되지 않고 Ring를 구성하는 모든 노드가 동이랗게 가지고 있는 데이터이다. 많은 Keyspace와 Table를 사용할 경우 메모리를 급격하게 소진할 수 있다.
 
+## 6.설치
+설치
+https://www.digitalocean.com/community/tutorials/how-to-install-cassandra-and-run-a-single-node-cluster-on-ubuntu-14-04
+멀티 노드
+https://www.digitalocean.com/community/tutorials/how-to-run-a-multi-node-cluster-database-with-cassandra-on-ubuntu-14-04
 
+작성 중
 
 **출처:
 http://meetup.toast.com/posts/58**
