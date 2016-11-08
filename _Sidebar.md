@@ -24,4 +24,6 @@
 * ETC
     * [[Docker | https://github.com/namgunghyeon/wiki/wiki/Docker]]
     * [[VirtualBox | https://github.com/namgunghyeon/wiki/wiki/Virtualbox]]
+* 기타 정리
+    * [[정리 | https://github.com/namgunghyeon/wiki/wiki/%EA%B8%B0%ED%83%80-%EC%A0%95%EB%A6%AC]]
 
