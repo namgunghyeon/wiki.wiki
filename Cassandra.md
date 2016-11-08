@@ -27,12 +27,16 @@ Cassandra 1.2에서는  **Keyspace > Table > Row > Column(Column Name + Column V
 위의 CQL Table에서 Row와 Column은 실제 데이터가 저장되는 Cassandra Data Layer의 Row, Column과는 의미가 다르다. CQL에서는 RDBMS의 Tuple, Attribute와 유사한 테이블의 행과 열의 의미와 가깝다.
 
 **Keyspace**
+논리적인 Data 저장소
 
 **Table**
+다수의 Row로 구성
 
 **Row**
+Key-Value로 이루어진 Column으로 구성
 
 **Column**
+저장할 데이터
 
 **Virtual Node**
 Cassandra에 Data를 CURD를 진행하고. 해당 데이터는 Partition Key로 지정된 Column의 Value가 Row Key가 되고 이 Row Key를 Hashing하여 Token을 계산한 뒤, 해당 Token의 범위에 속한 Node를 찾아 CURD를 진행한다. 각 노드별 Token의 범위가 할당되어 있어야한다.
