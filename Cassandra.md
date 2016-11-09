@@ -159,7 +159,6 @@ UN  127.0.0.1  97.11 KB   256          100.0%            77e8d23b-3e0d-45da-8700
 
 접속
 cqlsh
-ubuntu@ubuntu:~$ cqlsh
 Connected to Test Cluster at 127.0.0.1:9042.
 [cqlsh 5.0.1 | Cassandra 2.2.8 | CQL spec 3.3.1 | Native protocol v4]
 Use HELP for help.
@@ -201,7 +200,8 @@ auto_bootstrap: false
 #    cassandra-rackdc.properties and propagated to other nodes via
 #    gossip.  If cassandra-topology.properties exists, it is used as a
 
-ubuntu@ubuntu:~$ sudo nodetool status
+sudo service cassandra start
+sudo nodetool status
 Datacenter: dc1
 ===============
 Status=Up/Down
@@ -214,12 +214,13 @@ UN  192.168.56.119  149.7 KB   256          100.0%            77e8d23b-3e0d-45da
 
 Cassandra 접속
 ```bash
-ubuntu@ubuntu:~$ cqlsh cassandra02 9042
+cqlsh cassandra02 9042
 Connected to Test Cluster at cassandra02:9042.
 [cqlsh 5.0.1 | Cassandra 2.2.8 | CQL spec 3.3.1 | Native protocol v4]
 Use HELP for help.
 cqlsh> exit
-ubuntu@ubuntu:~$ cqlsh cassandra01 9042
+
+cqlsh cassandra01 9042
 Connected to Test Cluster at cassandra01:9042.
 [cqlsh 5.0.1 | Cassandra 2.2.8 | CQL spec 3.3.1 | Native protocol v4]
 Use HELP for help.
