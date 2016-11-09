@@ -14,6 +14,7 @@
     * [[Mysql| https://github.com/namgunghyeon/wiki/wiki/Mysql]]
     * [[Redis | https://github.com/namgunghyeon/wiki/wiki/Redis]]
     * [[Scylla | https://github.com/namgunghyeon/wiki/wiki/Scylla]]
+    * [[PostgreSQL | https://github.com/namgunghyeon/wiki/wiki/PostgreSQL]]
 * Log
     * [[Fluentd | https://github.com/namgunghyeon/wiki/wiki/Fluentd]]
     * [[Flume | https://github.com/namgunghyeon/wiki/wiki/Flume]]
