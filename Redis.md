@@ -6,6 +6,30 @@ Remote Dictionary server
 메모리에 데이터를 쓰는 In Memoery 데이터베이스 및 NoSQL로 분류되며, 메모리에 데이터를 저장하고 있어 빠른 읽기 쓰기 서비를 제공한다.
 
 ## 2.설치
+레디스 다운 및 설치
+```
+sudo apt-get update
+sudo apt-get install build-essential
+sudo apt-get install tcl8.5
+sudo apt-get install make
+
+wget http://download.redis.io/releases/redis-3.2.5.tar.gz
+tar xzf redis-3.2.5.tar.gz
+cd redis-3.2.5
+
+make
+```
+서버 실행
+```
+sudo ./redis-server /home/ubuntu/redis-3.2.5/redis.conf
+```
+
+클라이언트 접속
+```
+sudo ./redis-cli -h 127.0.0.1
+```
+
+
 
 
 
@@ -24,8 +48,11 @@ Remote Dictionary server
 
 ## 4.Cluster 구성
 
+## 5.Pub/Sub
+
 
 
 
 출처 :
+http://redis.io
 http://www.joinc.co.kr/w/man/12/REDIS/IntroDataType
