@@ -23,6 +23,8 @@
 * Language
     * [[Go| https://github.com/namgunghyeon/wiki/wiki/Go]]
     * [[Scala| https://github.com/namgunghyeon/wiki/wiki/Scala]]
+    * [[Python| https://github.com/namgunghyeon/wiki/wiki/Python]]
+
 * Application
     * [[Electron | https://github.com/namgunghyeon/wiki/wiki/Electron]]
 * ETC
