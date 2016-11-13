@@ -27,6 +27,8 @@
     * [[Node JS | https://github.com/namgunghyeon/wiki/wiki/Node-JS]]
 * Application
     * [[Electron | https://github.com/namgunghyeon/wiki/wiki/Electron]]
+* Algorithm
+    * [[Algorithm | https://github.com/namgunghyeon/wiki/wiki/Algorithm]]
 * ETC
     * [[Docker | https://github.com/namgunghyeon/wiki/wiki/Docker]]
     * [[VirtualBox | https://github.com/namgunghyeon/wiki/wiki/Virtualbox]]
