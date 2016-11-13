@@ -29,6 +29,8 @@
     * [[Electron | https://github.com/namgunghyeon/wiki/wiki/Electron]]
 * Algorithm
     * [[Algorithm | https://github.com/namgunghyeon/wiki/wiki/Algorithm]]
+* Design pattern
+    * [[Design pattern | https://github.com/namgunghyeon/wiki/wiki/Design-pattern]]
 * ETC
     * [[Docker | https://github.com/namgunghyeon/wiki/wiki/Docker]]
     * [[VirtualBox | https://github.com/namgunghyeon/wiki/wiki/Virtualbox]]
