@@ -25,6 +25,7 @@
     * [[Scala| https://github.com/namgunghyeon/wiki/wiki/Scala]]
     * [[Python| https://github.com/namgunghyeon/wiki/wiki/Python]]
     * [[Node JS | https://github.com/namgunghyeon/wiki/wiki/Node-JS]]
+    * [[ES6 | https://github.com/namgunghyeon/wiki/wiki/ES6]]
 * Application
     * [[Electron | https://github.com/namgunghyeon/wiki/wiki/Electron]]
 * Algorithm
