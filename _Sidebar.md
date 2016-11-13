@@ -1,8 +1,9 @@
-* Cluster
+* Distributed Computing
     * [[Mesos | https://github.com/namgunghyeon/wiki/wiki/Mesos]]
     * [[Chronos | https://github.com/namgunghyeon/wiki/wiki/Chronos]]
     * [[Spark | https://github.com/namgunghyeon/wiki/wiki/Spark]]
     * [[Zookeeper | https://github.com/namgunghyeon/wiki/wiki/Zookeeper]]
+    * [[Kubernetes | https://github.com/namgunghyeon/wiki/wiki/Kubernetes]]
 * BigData
     * [[Hadoop | https://github.com/namgunghyeon/wiki/wiki/Hadoop]]
     * [[Tajo | https://github.com/namgunghyeon/wiki/wiki/Tajo]]
