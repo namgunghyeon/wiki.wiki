@@ -364,6 +364,7 @@ https://hadoop.apache.org/docs/current/hadoop-project-dist/hadoop-common/FileSys
 
 ### Yarn의 구성
 ![hadoop](https://raw.githubusercontent.com/namgunghyeon/wiki/4623cab531ce383000e9367902503040b0097e69/images/hadoop/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202016-11-17%20%EC%98%A4%EC%A0%84%2012.50.42.png)
+
 **Yarn 하둡2의 핵심 시스템**
 - **Resource Manager**
   - golbal scheduler, 즉 마스터
