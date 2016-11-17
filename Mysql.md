@@ -96,7 +96,52 @@ CREATE , ALTER , DROP, RENAME ...
 
 
 ## 5.Replication 설정
+
+**사전 작업**
+```
+sudo vi /etc/mysql/my.cnf
+아래 설정 파일 추가
+
+## Replication related settings
+server_id = 1 <- master, slave가 서로 다른 고유한 ID를 가지고 있어야 한다.
+expire_logs_days = 7
+slave_net_timeout = 60
+log_slave_updates
+```
+
+**Mysql Replication 설정 순서**
+
+1. DB유저 생성
+2. DB 마스터와 슬레이브 동기화
+    - DB Data File Copy
+    - MySQL Dump(All Lock)
+    - Export/Import(Sing Transaction)
+3. Replication 시작
+
+
+**1.유저 생성**
+user : dbrepl
+
+**2.DB 데이터 동기화**
+- DB Data File Copy
+  - DB 서버 데몬을 내린 상태에서 데이터 파일 자체를 복사
+
+- MySQL Dump(All Lock)
+  - DB전체에 READ LOCK을 걸고 데이터를 Export하는 방식
+
+- Mysql Dump(Single Transaction)
+  - 서비스 중지가 불가능하고, 테이블이 트랙잭션을 지원하는 경우에만 사용할 수 있는 방법.
+  ```
+  서버에서 데이터를 덤프하기 전에 BEGIN SQL 명령문을 실행한다. 이것은 INNODB및 BDB와 같은 트랜잭션이 되는 테이블에서만 유용하다. 그 이유는 BEGIN이 다른 어플리케이션을 블러킹하지 않은 채로 입력될 때 데이터 베이스를 일관선 있게 덤프하기 때문이다.
+
+  ```
+**3.Replication 시작**
+앞에서 기록해 놓은 마스터 Binlog파일과 포지션을 세팅 후 슬레이브 서버를 구동시키면 된다.
+
+
+
 http://gywn.net/2012/02/mysql-replication-2/
+http://kit2013.tistory.com/157
 
 
 ### Mysql tuner
