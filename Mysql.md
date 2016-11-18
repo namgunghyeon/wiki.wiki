@@ -219,14 +219,12 @@ Master_SSL_Verify_Server_Cert: No
 ```
 위 와 같이 진행하면 마스터에 변경 사항이 있으면 슬레이브에도 반영된다.
 
-## 6.Query
-Where IN 쿼리 성능  
-http://jason-heo.github.io/mysql/2014/05/22/avoid-mysql-in.html
-
-
 http://gywn.net/2012/02/mysql-replication-2/
 http://kit2013.tistory.com/157
 
+## 6.Query
+Where IN 쿼리 성능  
+http://jason-heo.github.io/mysql/2014/05/22/avoid-mysql-in.html
 
 ### Mysql tuner
 https://simplyopensource.blogspot.kr/2016/03/run-mysqltuner-on-aws-rds.html
