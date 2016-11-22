@@ -1,4 +1,7 @@
 ## MVC(Model - View - Controller)
+
+![mvc](https://raw.githubusercontent.com/namgunghyeon/wiki/2a0a02e898426190eca765c853fc8fe2c450db21/images/design_pattern/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202016-11-22%20%EC%98%A4%EC%A0%84%2012.50.13.png)
+
  - 프로그램을 구성하는 요소들을 Model, View, Controller 세 가지로 나누어 각각 역활을 부여하고, 각자의 역할에만 충실해 결합도를 줄이는 패턴
  - Model
    - 데이터를 가진 객체
