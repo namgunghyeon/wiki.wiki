@@ -74,6 +74,12 @@ View의 어떤 ViewModel을 연결하느냐에 따라 로직 처리가 달라지
 ![mvc, mvp, mvvm](https://github.com/namgunghyeon/wiki/blob/master/images/design_pattern/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202016-11-22%20%EC%98%A4%ED%9B%84%2010.06.04.png?raw=true)
 
 
+## Python Patterns
+https://github.com/faif/python-patterns
+
+
+
+
 예제코드
 MVC
 http://theholmesoffice.com/getting-ready-for-scalability-creating-an-mvc-framework-for-our-node-js-page/
