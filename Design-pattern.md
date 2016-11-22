@@ -24,6 +24,30 @@
  View와 Model간의 의존성이 낮으면 낮을 수록 좋은 구성이며 View와 Model간의 의존성을 완전히 없앨 수 없다는 한계를 가지고 있다.
 
 
-## MVP
+## MVP(Model - View - Presenter)
+![mvp](https://raw.githubusercontent.com/namgunghyeon/wiki/0bcf5f0b6a01fc69ddba7f6da3b063fbb72bacec/images/design_pattern/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202016-11-22%20%EC%98%A4%ED%9B%84%2010.01.45.png)
+
+MVC모델에서 파생된 아키텍쳐로 MVC에서 Controller를 Presenter로 변경해 Model과 View의 의존도를 없애기 위해 등장
+
+- Model
+  - 데이터를 가진 객체
+
+- View
+  - UI Layer
+
+- Presenter
+  - 사용자의 이벤트에 대한 로직을 처리하고 Model을 관리하며 Model의 상태 변화를 View에게 알려는 역활도 수행한다.
+
+**Presenter는 Model과 View의 상호 작용을 담당한다.**
+
+```
+Client에서 들어오는 입력은 View가 받아서 처리하고 이벤트가 들어왔을 때 View는 이벤트를 Presenter에게 전달한다.
+Presenter는 이벤트를 바탕으로 Model을 조작하고, 그 결과를 다시 View에게 바인딩하면, View의 각 요소들이 업데이트 되는 구조이다.
+```
+
+ Model과 View의 의존성은 사라졌지만 Presenter와 View 간의 1:1관계로 둘의 의존성이 매우 강해진다는 문제가 있다.
+
+
+
 
 ## MVVM
