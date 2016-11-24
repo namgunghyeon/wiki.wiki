@@ -387,3 +387,8 @@ for (let value of iterable) {
 }
 
 ```
+
+
+# ES6 ECMAScript 6 — New Features: Overview & Comparison
+http://es6-features.org
+
