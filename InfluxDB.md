@@ -66,13 +66,90 @@ test
 
 ```
 
-## 3. Realy(HA구성)
+## 3.query
+https://docs.influxdata.com/influxdb/v1.1/query_language/spec/#identifiers
+
+
+## 4.Realy(HA구성)
+Enterprise를 사용할 경우 HA를 다른 설정없이 지원해준다.
 ![influxdb](https://raw.githubusercontent.com/namgunghyeon/wiki/9b03177d51f0f1d64bd96e34848d618a429b11f2/images/infulxdb/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202016-11-20%20%EC%98%A4%EC%A0%84%202.14.40.png)
 
 https://github.com/influxdata/influxdb-relay/blob/master/README.md
 
+ **Go 설치**
+참고
+https://www.digitalocean.com/community/tutorials/how-to-install-go-1-6-on-ubuntu-14-04
+
+```
+sudo mv go /usr/local
+sudo vi ~/.profile
+export PATH=$PATH:/usr/local/go/bin
+export GOROOT=/usr/local/go
+export PATH=$PATH:$GOROOT/bin
+export GOPATH=/home/ubuntu/go
+```
+
+**influxdb-relay 다운로드 및 설치**
+https://golang.org/dl/
+sudo curl -O https://storage.googleapis.com/golang/go1.7.3.linux-amd64.tar.gz
 
 
+```
+$ # Install influxdb-relay to your $GOPATH/bin
+$ go get -u github.com/influxdata/influxdb-relay
+$ # Edit your configuration file
+$ cp $GOPATH/src/github.com/influxdata/influxdb-relay/sample.toml ./relay.toml
+$ vim relay.toml
+$ # Start relay!
+$ $GOPATH/bin/influxdb-relay -config relay.toml
+```
+
+**Configuration**
+```
+[[http]]
+# Name of the HTTP server, used for display purposes only.
+name = "example-http"
+
+# TCP address to bind to, for HTTP server.
+bind-addr = "127.0.0.1:9096"
+
+# Enable HTTPS requests.
+ssl-combined-pem = "/etc/ssl/influxdb-relay.pem"
+
+# Array of InfluxDB instances to use as backends for Relay.
+output = [
+    # name: name of the backend, used for display purposes only.
+    # location: full URL of the /write endpoint of the backend
+    # timeout: Go-parseable time duration. Fail writes if incomplete in this time.
+    # skip-tls-verification: skip verification for HTTPS location. WARNING: it's insecure. Don't use in production.
+    { name="local1", location="http://127.0.0.1:8086/write", timeout="10s" },
+    { name="local2", location="http://127.0.0.1:7086/write", timeout="10s" },
+]
+
+[[udp]]
+# Name of the UDP server, used for display purposes only.
+name = "example-udp"
+
+# UDP address to bind to.
+bind-addr = "127.0.0.1:9096"
+
+# Socket buffer size for incoming connections.
+read-buffer = 0 # default
+
+# Precision to use for timestamps
+precision = "n" # Can be n, u, ms, s, m, h
+
+# Array of InfluxDB instances to use as backends for Relay.
+output = [
+    # name: name of the backend, used for display purposes only.
+    # location: host and port of backend.
+    # mtu: maximum output payload size
+    { name="local1", location="127.0.0.1:8089", mtu=512 },
+    { name="local2", location="127.0.0.1:7089", mtu=1024 },
+]
+```
+
+## 5.Kapacitor
 
 
 작업 중
