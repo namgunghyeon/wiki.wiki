@@ -5,7 +5,7 @@ Time-series DB는 데이터베이스 중에서도 시계열 데이터를 저장�
   - leveldb - a fast and lightweight key/value DB libary
   - TSM(Time Structured Merge) Engine https://www.influxdata.com/new-storage-engine-time-structured-merge-tree
 - SQL-like Query Language를 지원한다. group by, join 복수개의 time series를 Merge도 가능한다.
-- Cluster에 새로운 Node만 추갛면 쉽게 scale-out할 수 있다.
+- Cluster에 새로운 Node만 추가하면 쉽게 scale-out할 수 있다.**(현재는 정책이 변경되어 enterprise에서만 정식으로 HA를 지원하고 오픈 소스로 사용할 때는 Relay를 구성해서 사용가능하다.)**
 - 지정된 시간마다 Query를 실행하고 실행된 결과를 저장할 수 있다.(crontab 느낌)
 - HA는 relay https://docs.influxdata.com/influxdb/v1.1/high_availability/relay/ 를 통해 가능하다.
 - Go언어로 만들어져 있다.
