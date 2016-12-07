@@ -18,19 +18,31 @@ Container Orchestration툴
 https://www.youtube.com/watch?v=EZE-aw2ndjg
 
 ### Cluster
+```
 어플리케이션 컨테이너들이 배치되고 실행되는 컴퓨팅 자원
+```
 ### Pod
+```
 어플리케이션 실행에 필요한 도커 컨테이너들의 집합
+```
 ### Minion
+```
 관리를 받는 노드. 도커가 설치되어 있으며 설제로 컨테이너들이 생성되는 서버
+```
 ### Replication Controller
+```
 pod들의 라이플사이클 관리자
 pod들의 Health Status를 체크
+```
 ### Service
+```
 pod들을 하나의 서비스로 외부에 접근할 수 있도록 추상화한다.
 pod들을 하나의 서비스로 묶어서 외부에 제공한다.
+```
 ### Label
+```
 pod들의 그룹핑/조직화를 위해 관리하는 key-value pair/메타데이터
+```
 
 작성중
 
