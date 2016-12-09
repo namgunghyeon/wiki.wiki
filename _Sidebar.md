@@ -6,6 +6,7 @@
     * [[Kubernetes | https://github.com/namgunghyeon/wiki/wiki/Kubernetes]]
     * [[Rancher | https://github.com/namgunghyeon/wiki/wiki/Rancher]]
     * [[NIFI | https://github.com/namgunghyeon/wiki/wiki/NIFI]]
+    * [[etcd | https://github.com/namgunghyeon/wiki/wiki/etcd]]
 * BigData
     * [[Hadoop | https://github.com/namgunghyeon/wiki/wiki/Hadoop]]
     * [[Tajo | https://github.com/namgunghyeon/wiki/wiki/Tajo]]
