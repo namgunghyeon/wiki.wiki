@@ -14,7 +14,6 @@
     * [[Cassandra | https://github.com/namgunghyeon/wiki/wiki/Cassandra]]
     * [[HBase | https://github.com/namgunghyeon/wiki/wiki/HBase]]
 * DB
-    * [[InfluxDB | https://github.com/namgunghyeon/wiki/wiki/InfluxDB]]
     * [[Mysql| https://github.com/namgunghyeon/wiki/wiki/Mysql]]
     * [[Redis | https://github.com/namgunghyeon/wiki/wiki/Redis]]
     * [[Scylla | https://github.com/namgunghyeon/wiki/wiki/Scylla]]
@@ -35,6 +34,10 @@
     * [[Algorithm | https://github.com/namgunghyeon/wiki/wiki/Algorithm]]
 * Design pattern
     * [[Design pattern | https://github.com/namgunghyeon/wiki/wiki/Design-pattern]]
+* InfluxData
+    * [[Influx DB | https://github.com/namgunghyeon/wiki/wiki/InfluxDB]]
+    * [[Telegraf | https://github.com/namgunghyeon/wiki/wiki/InfluxDB]]
+    * [[Kapacitor | https://github.com/namgunghyeon/wiki/wiki/InfluxDB]]
 * ETC
     * [[Docker | https://github.com/namgunghyeon/wiki/wiki/Docker]]
     * [[VirtualBox | https://github.com/namgunghyeon/wiki/wiki/Virtualbox]]
@@ -42,4 +45,5 @@
     * [[Nginx | https://github.com/namgunghyeon/wiki/wiki/Nginx]]
 * 기타 정리
     * [[정리 | https://github.com/namgunghyeon/wiki/wiki/%EA%B8%B0%ED%83%80-%EC%A0%95%EB%A6%AC]]
+
 
