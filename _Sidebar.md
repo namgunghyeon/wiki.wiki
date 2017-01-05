@@ -45,7 +45,7 @@
     * [[Restful | https://github.com/namgunghyeon/wiki/wiki/Restful]]
     * [[Nginx | https://github.com/namgunghyeon/wiki/wiki/Nginx]]
 * 기타 정리
-    * [[Goods | https://github.com/namgunghyeon/wiki/wiki/Goods]
+    * [[Goods | https://github.com/namgunghyeon/wiki/wiki/Goods]]
     * [[정리 | https://github.com/namgunghyeon/wiki/wiki/%EA%B8%B0%ED%83%80-%EC%A0%95%EB%A6%AC]]
 
 
