@@ -8,3 +8,7 @@ npm install -g create-react-app
 
 기본 강좌
 https://velopert.com/921
+
+lifecyle
+
+flux architecture
