@@ -1,0 +1,1 @@
+cassandra_python-driver_v1.0.0-beta1
