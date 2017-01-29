@@ -9,6 +9,7 @@ npm install -g create-react-app
 기본 강좌
 https://velopert.com/921
 
-lifecyle
+lifecycle
 
 flux architecture
+![flux](https://github.com/namgunghyeon/wiki/blob/master/images/reactjs/redux-unidir-ui-arch.jpg?raw=true)
