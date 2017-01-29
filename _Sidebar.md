@@ -48,5 +48,5 @@
     * [[Goods | https://github.com/namgunghyeon/wiki/wiki/Goods]]
     * [[정리 | https://github.com/namgunghyeon/wiki/wiki/%EA%B8%B0%ED%83%80-%EC%A0%95%EB%A6%AC]]
 * Open Source Analysis
-
+    * [[cassandra_node_v1.0.0-beta1 | https://github.com/namgunghyeon/wiki/wiki/cassandra_nodejs-driver_v1.0.0-beta1]]
 
