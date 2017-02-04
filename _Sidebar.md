@@ -48,7 +48,7 @@
     * [[Goods | https://github.com/namgunghyeon/wiki/wiki/Goods]]
     * [[정리 | https://github.com/namgunghyeon/wiki/wiki/%EA%B8%B0%ED%83%80-%EC%A0%95%EB%A6%AC]]
 * Open Source Analysis
-    * [[Cassandra Analysis | https://github.com/namgunghyeon/wiki/wiki/cassandra_analysis]]
+    * [[Cassandra Driver Analysis | https://github.com/namgunghyeon/wiki/wiki/cassandra_driver_analysis]]
 
 
 
