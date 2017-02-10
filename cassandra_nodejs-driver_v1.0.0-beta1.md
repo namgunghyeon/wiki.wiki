@@ -8,6 +8,7 @@ https://github.com/datastax/nodejs-driver/tree/v1.0.0-beta1
  - 작업중
 
 **Flow Chart**
- - 작업중
+ - Client Connection Flow
+![image](https://github.com/namgunghyeon/wiki/blob/master/images/cassandra-analysis/node/node-init-flow.png?raw=true)
 
 **Source analysis**
