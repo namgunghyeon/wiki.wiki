@@ -11,6 +11,9 @@ https://github.com/datastax/nodejs-driver/tree/v1.0.0-beta1
  - Client Connection Flow
 ![image](https://github.com/namgunghyeon/wiki/blob/master/images/cassandra-analysis/node/node-init-flow.png?raw=true)
 
+ - Execute Flow
+![image](https://github.com/namgunghyeon/wiki/blob/master/images/cassandra-analysis/node/node-execute-flow.png?raw=true)
+
 ***쿼리 요청 기본 흐름***
 
 1. connection 연결 체크
