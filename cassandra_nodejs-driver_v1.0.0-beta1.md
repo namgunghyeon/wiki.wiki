@@ -18,5 +18,5 @@ https://github.com/datastax/nodejs-driver/tree/v1.0.0-beta1
 3. 실제 전송을 하는 requstHandler 생성
 4. 요청된 쿼리를 Cassandra로 전송
 5. Cassandra 서버로 부터 결과를 전송 받음
-6.전송 받은 결과를 전달 callback
+6. 전송 받은 결과를 전달 callback
     - (4번일 때 요청에 대한 callback를 (streamId, callback)저장, 6번에 찾아서 callback으로 리턴)
