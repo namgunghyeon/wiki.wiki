@@ -3,7 +3,7 @@ cassandra_nodejs-driver_v1.0.0-beta1
 https://github.com/datastax/nodejs-driver/tree/v1.0.0-beta1
 
 **Class Diagram**
- - 작업중
+ - ![image](https://github.com/namgunghyeon/wiki/blob/master/images/cassandra-analysis/node/noe-class-diagram.png?raw=true)
 
 **Flow Chart**
  - Client Connection Flow
