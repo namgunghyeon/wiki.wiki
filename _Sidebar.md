@@ -33,6 +33,7 @@
     * [[React JS | https://github.com/namgunghyeon/wiki/wiki/React-Js]]
 * Algorithm
     * [[Algorithm | https://github.com/namgunghyeon/wiki/wiki/Algorithm]]
+    * [[Bloom_Filter | https://github.com/namgunghyeon/wiki/wikiBloom_Filter]]
 * Design pattern
     * [[Design pattern | https://github.com/namgunghyeon/wiki/wiki/Design-pattern]]
 * InfluxData
