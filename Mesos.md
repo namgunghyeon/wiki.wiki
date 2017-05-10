@@ -27,7 +27,6 @@
 
 ## 4.Mesos + Marathon 구성하기
 GCE TEST 계정 사용
-nkh@encoredtech.com(만료)
 설치 방법
 http://www.joinc.co.kr/w/man/12/mesos
 
