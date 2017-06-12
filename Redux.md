@@ -61,5 +61,7 @@ test 함수는 test2함수의 return 값을 받아서 처리될 때 compose로 �
 ### Source Analysis
 구현 방식이 고차함수(함수를 return 하거나 파라미터로 받아서 사용)로 되어 있다.
 
+[Git](https://github.com/namgunghyeon/redux_study)
+
 ***출처: https://haruair.github.io/flux/docs/overview.html,
 https://deminoth.github.io/redux/Glossary.html***
