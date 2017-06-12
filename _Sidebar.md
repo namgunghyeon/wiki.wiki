@@ -31,6 +31,7 @@
 * Application
     * [[Electron | https://github.com/namgunghyeon/wiki/wiki/Electron]]
     * [[React JS | https://github.com/namgunghyeon/wiki/wiki/React-Js]]
+    * [[Redux | https://github.com/namgunghyeon/wiki/wiki/redux]]
 * Algorithm
     * [[Algorithm | https://github.com/namgunghyeon/wiki/wiki/Algorithm]]
     * [[Bloom_Filter| https://github.com/namgunghyeon/wiki/wiki/Bloom_Filter]]
